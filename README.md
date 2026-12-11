@@ -57,3 +57,7 @@ Run `python -m pytest -q` and `cd frontend && npm install && npm run build`. Git
 Prices are synthetic, not live market data. Each scenario assumes perfect foresight, so revenue is an upper bound rather than an actionable forecast. The model omits ancillary services, network constraints, market fees and detailed battery aging. Small scenario samples do not establish reliable tail risk. Local Docker credentials are development-only; authentication, migrations, rate limiting and production deployment remain future work.
 
 This is an independent portfolio project, not affiliated with Ascend Analytics.
+
+## Polyglot integration lab
+
+An ASP.NET Core gateway, reproducible scenario CSV export, and SAS/GAMS reference programs are described in [the integration guide](docs/polyglot.md). The gateway has a CI integration check; SAS and GAMS execution require separate runtime verification.

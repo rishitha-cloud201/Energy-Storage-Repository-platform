@@ -1,14 +1,8 @@
-/* Illustrative SAS revenue summary; replace sample rows with exported runs. */
+/* Run from repository root after generating scenario_results.csv. */
 data scenarios;
- input scenario revenue_usd;
- datalines;
-1 120
-2 150
-3 90
-4 180
-5 110
-;
+  infile "scenario_results.csv" dsd firstobs=2 truncover;
+  input scenario revenue_usd;
 run;
-proc means data=scenarios mean std min max p5 p95;
- var revenue_usd;
+proc means data=scenarios n mean std min max p5 p95;
+  var revenue_usd;
 run;
