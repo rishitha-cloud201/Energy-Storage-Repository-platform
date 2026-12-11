@@ -1,5 +1,9 @@
 # Energy Storage Optimization Platform
 
+[![Application checks](https://github.com/rishitha-cloud201/Energy-Storage-Repository-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/rishitha-cloud201/Energy-Storage-Repository-platform/actions/workflows/ci.yml)
+
+**Stack:** Python · FastAPI · SciPy/HiGHS · React · TypeScript · PostgreSQL · Docker
+
 An independent research application for exploring battery arbitrage in electricity markets. Given hourly prices, the solver chooses when to buy, store and sell electricity while respecting physical constraints.
 
 ## Run locally
