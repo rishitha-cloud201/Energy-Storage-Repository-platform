@@ -47,6 +47,9 @@ Expected net revenue: $450, with 5 MWh charged then discharged.
 
 ## Validation
 
+GitHub Actions checks the backend, frontend and a PostgreSQL persistence round-trip against an isolated database. See [verification guide](docs/verification.md) for the exact commands, evidence boundaries and further work.
+
+
 Run `python -m pytest -q` and `cd frontend && npm install && npm run build`. GitHub Actions runs these checks. The GAMS reference model and SAS summary are illustrative examples requiring their respective runtimes; they are not validated by Python CI.
 
 ## Limitations
